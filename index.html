@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siddharth Paudel</title>
+<meta name="description" content="Personal website of Siddharth Paudel, Grade 11 student at Others Madhyamik Vidyalaya. Free games and study tools.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Newsreader:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home">Siddharth Paudel</a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#games">Games</a>
+    <a href="#tools">Study tools</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <p class="kicker">Grade 11 · Others Madhyamik Vidyalaya</p>
+    <h1>Siddharth<br>Paudel</h1>
+    <p class="lead">This is my corner of the internet. Play a game, use a study tool, or read a bit about me.</p>
+    <a class="btn" href="#games">Play a game</a>
+  </section>
+
+  <section id="about" class="block">
+    <h2>About me</h2>
+    <p>Hi, I’m Siddharth. I’m a Grade 11 student at Others Madhyamik Vidyalaya. I made this website to share who I am, a few games anyone can play, and small tools that help with studying.</p>
+    <p>I’m still learning, and I want to keep building things for the web. If you have an idea or found a bug, please tell me.</p>
+  </section>
+
+  <section id="games" class="block">
+    <h2>Games</h2>
+    <p class="sub">Free to play. No sign-up needed.</p>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-tab="ttt">Tic-Tac-Toe</button>
+      <button role="tab" aria-selected="false" data-tab="guess">Guess the Number</button>
+      <button role="tab" aria-selected="false" data-tab="mem">Memory Match</button>
+    </div>
+
+    <div class="panel" id="ttt">
+      <div class="row">
+        <label>Mode
+          <select id="ttt-mode"><option value="cpu">Play the computer</option><option value="two">Two players</option></select>
+        </label>
+        <button class="btn small" id="ttt-reset">New game</button>
+      </div>
+      <p class="status" id="ttt-status" aria-live="polite"></p>
+      <div class="board" id="ttt-board"></div>
+    </div>
+
+    <div class="panel" id="guess" hidden>
+      <p>I’m thinking of a number from 1 to 100. Can you find it?</p>
+      <div class="row">
+        <input id="guess-input" type="number" min="1" max="100" inputmode="numeric" aria-label="Your guess">
+        <button class="btn small" id="guess-go">Guess</button>
+        <button class="btn small ghost" id="guess-reset">New number</button>
+      </div>
+      <p class="status" id="guess-status" aria-live="polite"></p>
+    </div>
+
+    <div class="panel" id="mem" hidden>
+      <div class="row">
+        <span class="status" id="mem-status" aria-live="polite">Moves: 0</span>
+        <button class="btn small" id="mem-reset">Shuffle</button>
+      </div>
+      <div class="memgrid" id="mem-grid"></div>
+    </div>
+  </section>
+
+  <section id="tools" class="block">
+    <h2>Study tools</h2>
+    <div class="toolgrid">
+      <div class="tool">
+        <h3>Focus timer</h3>
+        <p class="sub">Study for 25 minutes, then rest for 5.</p>
+        <div class="clock" id="clock" aria-live="off">25:00</div>
+        <div class="row">
+          <button class="btn small" id="clock-start">Start</button>
+          <button class="btn small ghost" id="clock-reset">Reset</button>
+        </div>
+        <p class="status" id="clock-mode">Focus time</p>
+      </div>
+      <div class="tool">
+        <h3>Percentage calculator</h3>
+        <p class="sub">Enter your marks to see your percentage.</p>
+        <div class="row">
+          <label>Marks you got <input id="p-got" type="number" min="0" step="any"></label>
+          <label>Total marks <input id="p-total" type="number" min="1" step="any"></label>
+        </div>
+        <button class="btn small" id="p-go">Calculate</button>
+        <p class="status" id="p-out" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="block">
+    <h2>Contact</h2>
+    <p>Want to say hello? Reach me here.</p>
+    <ul class="links">
+      <!-- Replace these with your real links -->
+      <li><a href="mailto:your-email@example.com">your-email@example.com</a></li>
+      <li><a href="https://github.com/your-username">GitHub</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Siddharth Paudel</footer>
+<script src="script.js"></script>
+</body>
+</html>
