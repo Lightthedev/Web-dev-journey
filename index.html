@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siddhartha Paudel | Beyond the Ordinary.</title>
+<meta name="description" content="Personal website of Siddhartha Paudel, a Grade 11 science student into technology, mathematics and games.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a href="#home" class="logo">SP</a>
+  <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+  <nav id="menu">
+    <a href="#about">About</a><a href="#hobbies">Hobbies</a><a href="#gaming">Gaming</a>
+    <a href="#play">Play</a><a href="#interests">Interests</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="tag">Beyond the Ordinary.</p>
+    <h1>SIDDHARTHA<br>PAUDEL</h1>
+    <p class="sub">Student | Tech Enthusiast | Gamer | Curious Mind</p>
+    <p class="cycle" aria-live="polite"><span id="typed"></span><i class="caret"></i></p>
+    <div class="btns">
+      <a href="#about" class="btn primary">Explore My World</a>
+      <a href="#play" class="btn ghost">Play a Game</a>
+    </div>
+  </div>
+  <div class="photo">
+    <div class="ring"></div>
+    <!-- REPLACE: profile.jpg (repository root) -->
+    <img src="/profile.jpg" alt="Portrait of Siddhartha Paudel" width="413" height="531" onerror="this.onerror=null;this.src='/placeholder.svg'">
+  </div>
+</section>
+
+<section id="about" class="sec">
+  <h2>About me</h2>
+  <p class="lead reveal">Hey! I'm Siddhartha Paudel, a Grade 11 Science student who loves exploring the world of technology, mathematics, science, and creativity. I'm always curious about how things work and enjoy learning new skills, solving problems, watching movies, and exploring digital worlds.</p>
+  <div class="grid g4">
+    <article class="glass reveal"><h3>Name</h3><p>Siddhartha Paudel</p></article>
+    <article class="glass reveal"><h3>Education</h3><p>Grade 11, Science Stream</p></article>
+    <article class="glass reveal"><h3>Interests</h3><p>Technology, mathematics, science, movies and games</p></article>
+    <article class="glass reveal"><h3>Learning journey</h3><p>Programming, web development, and sharper problem-solving</p></article>
+  </div>
+</section>
+
+<section id="hobbies" class="sec">
+  <h2>My hobbies</h2>
+  <div class="grid g4">
+    <article class="glass hobby h-movies reveal" style="--c:#a855f7">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="12" width="36" height="26" rx="4"/><path d="M6 20h36M14 12l-4 8M24 12l-4 8M34 12l-4 8"/></svg>
+      <h3>Movies</h3><p>Cinema, storytelling, entertainment, and exploring different movie genres.</p></article>
+    <article class="glass hobby h-technology reveal" style="--c:#22d3ee">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="10" width="32" height="22" rx="3"/><path d="M4 38h40M18 20l-4 4 4 4M30 20l4 4-4 4"/></svg>
+      <h3>Technology</h3><p>Programming, computers, AI, web development, and discovering new technologies.</p></article>
+    <article class="glass hobby h-math reveal" style="--c:#3b82f6">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 14h14M17 7v14M28 34h14M10 34l10-8M10 26l10 8M30 12h12"/></svg>
+      <h3>Mathematics</h3><p>Logical thinking, problem-solving, mathematical concepts, and interesting challenges.</p></article>
+    <article class="glass hobby h-gaming reveal" style="--c:#ec4899">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="14" width="38" height="22" rx="10"/><path d="M15 20v10M10 25h10M31 22h.01M36 28h.01"/></svg>
+      <h3>Gaming</h3><p>Chess, Red Dead Redemption, Sudoku, and strategy games.</p></article>
+  </div>
+</section>
+
+<section id="gaming" class="sec">
+  <h2>Gaming corner</h2>
+  <p class="hint">Tap or click a card to flip it.</p>
+  <div class="grid g3">
+    <button class="flip chess reveal" aria-label="Chess card, flip">
+      <span class="face front"><b class="big">&#9822;</b><h3>Chess</h3><p>Strategy, patience, and logical thinking.</p></span>
+      <span class="face back"><p>Every move is a trade-off. I like thinking three steps ahead and learning from each loss.</p></span>
+    </button>
+    <button class="flip rdr reveal" aria-label="Red Dead Redemption card, flip">
+      <span class="face front"><b class="big">&#9733;</b><h3>Red Dead Redemption</h3><p>A cinematic western of dust, horizons, and stories.</p></span>
+      <span class="face back"><p>Open plains at sunset and a story that feels like a film I can walk through.</p></span>
+    </button>
+    <button class="flip sudoku reveal" aria-label="Sudoku card, flip">
+      <span class="face front"><span class="mini" aria-hidden="true"></span><h3>Sudoku</h3><p>Clean logic, one number at a time.</p></span>
+      <span class="face back"><p>No guessing, just deduction. Every grid has exactly one answer to find.</p></span>
+    </button>
+  </div>
+</section>
+
+<section id="play" class="sec">
+  <h2>Flappy game</h2>
+  <p class="hint">Press Space, click, or tap to flap.</p>
+  <div class="game-wrap glass">
+    <canvas id="game" width="400" height="600" tabindex="0" aria-label="Flappy bird game"></canvas>
+    <div class="overlay" id="startScreen"><h3>Ready?</h3><p>Fly through the gaps.</p><button class="btn primary" id="startBtn">Start</button></div>
+    <div class="overlay hidden" id="overScreen"><h3>Game over</h3><p>Score <b id="finalScore">0</b> &middot; Best <b id="finalBest">0</b></p><button class="btn primary" id="restartBtn">Restart</button></div>
+  </div>
+</section>
+
+<section id="interests" class="sec">
+  <h2>My interests</h2>
+  <ul class="chips">
+    <li class="reveal">Science</li><li class="reveal">Programming</li><li class="reveal">Artificial Intelligence</li>
+    <li class="reveal">Mathematics</li><li class="reveal">Web Development</li><li class="reveal">Digital Creativity</li>
+  </ul>
+</section>
+
+<section id="contact" class="sec">
+  <h2>Say hello</h2>
+  <p class="lead reveal">Got an idea, a puzzle, or a movie recommendation? I'd love to hear it.</p>
+  <div class="glass contact reveal">
+    <!-- REPLACE the placeholders below with your real details -->
+    <a href="mailto:your-email@example.com">your-email@example.com</a>
+    <div class="social">
+      <a href="#" data-soc>Instagram</a><a href="#" data-soc>GitHub</a><a href="#" data-soc>LinkedIn</a><a href="#" data-soc>YouTube</a>
+    </div>
+    <p id="socNote" class="hint" role="status"></p>
+  </div>
+</section>
+</main>
+
+<footer><p>Designed with curiosity by Siddhartha Paudel. &copy; <span id="year"></span></p></footer>
+<script src="main.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
